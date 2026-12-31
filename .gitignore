@@ -1,0 +1,24 @@
+# Build output
+bin/
+obj/
+artifacts/
+
+# Test results
+TestResults/
+*.trx
+
+# Visual Studio and Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# Playwright traces and reports, if they are enabled later
+test-results/
+playwright-report/
+blob-report/
+
+# OS files
+Thumbs.db
+.DS_Store
